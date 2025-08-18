@@ -23,8 +23,8 @@
 
 <img width="55%" align="right" alt="Github" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" />
 
-- 🌱 Currently learning on Node.js and MongoDB
-- 🎨 Skilled in Graphic Designing
+- 🌱 Currently learning Node.js and MongoDB
+- 🎨 Skilled in Graphic Design
 - 📕 Microsoft Certified Trainer  
 - 📚 Microsoft Innovative Educator Master Trainer  
 - 🖥️ Former Chair — ACM MUET Student Chapter  
