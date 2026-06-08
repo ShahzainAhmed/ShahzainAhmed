@@ -23,7 +23,7 @@
 
 <img width="55%" align="right" alt="Github" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" />
 
-- 🌱 Currently learning Node.js and MongoDB
+- 🌱 Currently learning Supabase
 - 🎨 Skilled in Graphic Design
 - 📕 Microsoft Certified Trainer  
 - 📚 Microsoft Innovative Educator Master Trainer  
