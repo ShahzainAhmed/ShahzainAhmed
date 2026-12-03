@@ -11,15 +11,6 @@
   4 apps live on Google Play and the App Store, mostly in healthcare.
 </p>
 
-<p align="center">
-  <a href="https://shahzainahmed.dev"><img src="https://img.shields.io/badge/Portfolio-B91C3C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://linkedin.com/in/shahzainahmed"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:shahzainahmed57@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.behance.net/shahzainahmed"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"></a>
-  <a href="https://www.patreon.com/ShahzainAhmed"><img src="https://img.shields.io/badge/Patreon-000000?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon"></a>
-  <a href="https://www.tiktok.com/@fluttermotionlab"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
-</p>
-
 <hr>
 
 <img src="how-i-ship.svg" align="right" width="420" alt="How I ship: Flutter, FastAPI, PostgreSQL and OpenAI, Codemagic CI/CD, live on App Store and Google Play">
@@ -54,5 +45,13 @@
 
 <h2>Connect with me <img src="https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif" width="50px"></h2>
 
-<p align="center"><b>Open to Flutter and full-stack mobile roles in Pakistan, KSA, UAE, and remote teams.</b><br>
-Reach me at <a href="mailto:shahzainahmed57@gmail.com">shahzainahmed57@gmail.com</a> or through the links above.</p>
+<p align="left">
+  <a href="https://shahzainahmed.dev"><img src="https://img.shields.io/badge/Portfolio-B91C3C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/shahzainahmed"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:shahzainahmed57@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.behance.net/shahzainahmed"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"></a>
+  <a href="https://www.patreon.com/ShahzainAhmed"><img src="https://img.shields.io/badge/Patreon-000000?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon"></a>
+  <a href="https://www.tiktok.com/@fluttermotionlab"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
+</p>
+
+<p align="left"><b>Open to Flutter and full-stack mobile roles in Pakistan, KSA, UAE, and remote teams.</b></p>
