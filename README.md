@@ -8,7 +8,7 @@
 
 <p align="center">
   Flutter · FastAPI · AI Integrations<br>
-  I build mobile apps end to end, from Flutter UI to FastAPI backend to the App Store.<br>
+  I build mobile apps end-to-end, from Flutter UI and FastAPI backends to Android and iOS releases.<br>
   4 apps live on Google Play and the App Store, mostly in healthcare.
 </p>
 
