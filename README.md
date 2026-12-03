@@ -48,4 +48,4 @@
   <a href="https://www.tiktok.com/@fluttermotionlab" title="TikTok"><img src="tiktok.svg" width="44" height="44" alt="TikTok"></a>
 </p>
 
-<p align="left"><b>Open to Flutter and Full-Stack roles in Pakistan, KSA, UAE, and remote teams.</b></p>
+<p align="left"><b>Open to Flutter and Full-Stack roles in Pakistan, KSA, UAE, or elsewhere abroad, and with remote international teams. Happy to relocate.</b></p>
