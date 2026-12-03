@@ -1,6 +1,7 @@
-<h1 align="center">
+<h1 align="center" style="display: flex; align-items: center; justify-content: center; text-align: center;">
   <img width="10%" align="left" alt="Octocat" src="https://octodex.github.com/images/daftpunktocat-thomas.gif" />
   <img width="10%" align="right" alt="Octocat" src="https://octodex.github.com/images/daftpunktocat-guy.gif" />
+
   Hello, I am Shahzain Ahmed!<br>
   ✨&nbsp;&nbsp;Full Stack Mobile Engineer&nbsp;&nbsp;⚡
 </h1>
@@ -13,7 +14,7 @@
 
 <hr>
 
-<img src="how-i-ship.svg" align="right" width="420" alt="How I ship: Flutter, FastAPI, PostgreSQL and OpenAI, Codemagic CI/CD, live on App Store and Google Play">
+<img src="how-i-ship.svg" align="right" width="470" alt="How I ship: Flutter, FastAPI, PostgreSQL and OpenAI, Codemagic CI/CD, live on App Store and Google Play">
 
 ### 🚀 What I've built
 - 🏥 **Identify Health:** sole developer of a healthcare platform with a Flutter patient app, Flutter Web provider portal, FastAPI + PostgreSQL backend (218 API endpoints), and an OpenAI-powered care flow
@@ -27,9 +28,9 @@
 - 👨🏻‍🎨 Former Graphic Design Head, MLSA Society
 - 📕 Microsoft Certified Trainer and Innovative Educator Master Trainer (2020–2022)
 
-> Most of my production work lives in private client repositories. The public repos here are Flutter UI builds and experiments.
-
 <br clear="right">
+
+> Most of my production work lives in private client repositories. The public repos here are Flutter UI builds and experiments.
 
 <h2>Skills <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="20px"></h2>
 
@@ -46,12 +47,12 @@
 <h2>Connect with me <img src="https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif" width="50px"></h2>
 
 <p align="left">
-  <a href="https://shahzainahmed.dev"><img src="https://img.shields.io/badge/Portfolio-B91C3C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://linkedin.com/in/shahzainahmed"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:shahzainahmed57@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.behance.net/shahzainahmed"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"></a>
-  <a href="https://www.patreon.com/ShahzainAhmed"><img src="https://img.shields.io/badge/Patreon-000000?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon"></a>
-  <a href="https://www.tiktok.com/@fluttermotionlab"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
+  <a href="https://shahzainahmed.dev" title="Portfolio"><img src="portfolio.svg" width="44" height="44" alt="Portfolio"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/shahzainahmed/" title="LinkedIn"><img src="linkedin.svg" width="44" height="44" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:shahzainahmed57@gmail.com" title="Email"><img src="email.svg" width="44" height="44" alt="Email"></a>&nbsp;
+  <a href="https://www.behance.net/shahzainahmed" title="Behance"><img src="behance.svg" width="44" height="44" alt="Behance"></a>&nbsp;
+  <a href="https://www.patreon.com/ShahzainAhmed" title="Patreon"><img src="patreon.svg" width="44" height="44" alt="Patreon"></a>&nbsp;
+  <a href="https://www.tiktok.com/@fluttermotionlab" title="TikTok"><img src="tiktok.svg" width="44" height="44" alt="TikTok"></a>
 </p>
 
 <p align="left"><b>Open to Flutter and full-stack mobile roles in Pakistan, KSA, UAE, and remote teams.</b></p>
