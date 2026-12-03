@@ -27,7 +27,7 @@
 - 🖥️ Former Chair, ACM MUET Student Chapter
 - 🎨 Former Director of Graphic Design, GDSC
 - 👨🏻‍🎨 Former Graphic Design Head, MLSA Society
-- 📕 Microsoft Certified Trainer and Innovative Educator Master Trainer
+- 📕 Microsoft Certified Trainer and Innovative Educator Expert
 
 <br clear="right">
 
@@ -35,12 +35,6 @@
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=flutter,dart,py,fastapi,postgres,firebase,supabase,git,github,githubactions,androidstudio,vscode,postman,figma,xd,ai&perline=16" alt="Skills" />
-</p>
-<p align="left">
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white" alt="OpenAI">
-  <img src="https://img.shields.io/badge/Codemagic-F45E3F?style=flat&logo=codemagic&logoColor=white" alt="Codemagic">
-  <img src="https://img.shields.io/badge/HealthKit-000000?style=flat&logo=apple&logoColor=white" alt="HealthKit">
-  <img src="https://img.shields.io/badge/Jitsi-1D76BA?style=flat&logo=jitsi&logoColor=white" alt="Jitsi">
 </p>
 
 <h2>Connect with me <img src="https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif" width="50px"></h2>
@@ -54,4 +48,4 @@
   <a href="https://www.tiktok.com/@fluttermotionlab" title="TikTok"><img src="tiktok.svg" width="44" height="44" alt="TikTok"></a>
 </p>
 
-<p align="left"><b>Open to Flutter and full-stack mobile roles in Pakistan, KSA, UAE, and remote teams.</b></p>
+<p align="left"><b>Open to Flutter and Full-Stack roles in Pakistan, KSA, UAE, and remote teams.</b></p>
