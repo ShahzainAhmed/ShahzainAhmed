@@ -12,11 +12,11 @@
   4 apps live on Google Play and the App Store, mostly in healthcare.
 </p>
 
+<img src="how-i-ship.svg" width="100%" alt="How I ship: a loop of ticket, build, quality gate, ship and observe. Every production issue becomes the next ticket.">
+
 <hr>
 
 ### 🚀 What I've built
-
-<img src="how-i-ship.svg" width="100%" alt="How I ship: a loop of ticket, build, quality gate, ship and observe. Every production issue becomes the next ticket.">
 
 - 🏥 **Identify Health:** sole developer of a healthcare platform with a Flutter patient app, Flutter Web provider portal, FastAPI + PostgreSQL backend (218 API endpoints), and an OpenAI-powered care flow
 - 📱 **Saned Health apps:** delivered the first App Store and Google Play launches of Saned Care Provider and Farabi Lab Home Care, and led the Agora-to-Jitsi video migration with iOS CallKit
