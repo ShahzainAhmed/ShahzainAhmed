@@ -16,7 +16,7 @@
 
 ### 🚀 What I've built
 
-<img src="how-i-ship.svg" align="right" width="470" alt="How I ship: Flutter, FastAPI, PostgreSQL and OpenAI, Codemagic CI/CD, live on App Store and Google Play">
+<img src="how-i-ship.svg" width="100%" alt="How I ship: a loop of ticket, build, quality gate, ship and observe. Every production issue becomes the next ticket.">
 
 - 🏥 **Identify Health:** sole developer of a healthcare platform with a Flutter patient app, Flutter Web provider portal, FastAPI + PostgreSQL backend (218 API endpoints), and an OpenAI-powered care flow
 - 📱 **Saned Health apps:** delivered the first App Store and Google Play launches of Saned Care Provider and Farabi Lab Home Care, and led the Agora-to-Jitsi video migration with iOS CallKit
@@ -28,8 +28,6 @@
 - 🎨 Former Director of Graphic Design, GDSC
 - 👨🏻‍🎨 Former Graphic Design Head, MLSA Society
 - 📕 Microsoft Certified Trainer and Innovative Educator Expert
-
-<br clear="right">
 
 <h2>Skills <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="20px"></h2>
 
